@@ -1,0 +1,5 @@
+CLAUDE.md
+
+# Xcode user-specific files
+xcuserdata/
+*.xcuserstate
